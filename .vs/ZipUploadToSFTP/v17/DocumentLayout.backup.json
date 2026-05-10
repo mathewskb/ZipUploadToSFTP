@@ -1,0 +1,176 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SelfStudies\\ZipUploadToSFTP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\models\\sftpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:models\\sftpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\services\\zipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:services\\zipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\services\\sftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:services\\sftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\controllers\\fileuploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:controllers\\fileuploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\interfaces\\isftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:interfaces\\isftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|c:\\selfstudies\\zipuploadtosftp\\interfaces\\izipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B744E1B-B421-4D49-A483-B54AB66F45BD}|ZipUploadToSFTP.csproj|solutionrelative:interfaces\\izipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:68873235:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SftpSettings.cs",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\Models\\SftpSettings.cs",
+              "RelativeDocumentMoniker": "Models\\SftpSettings.cs",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\Models\\SftpSettings.cs",
+              "RelativeToolTip": "Models\\SftpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T05:17:40.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-10T05:16:46.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ISftpService.cs",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\Interfaces\\ISftpService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\ISftpService.cs",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\Interfaces\\ISftpService.cs",
+              "RelativeToolTip": "Interfaces\\ISftpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T05:15:02.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IZipService.cs",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\Interfaces\\IZipService.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IZipService.cs",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\Interfaces\\IZipService.cs",
+              "RelativeToolTip": "Interfaces\\IZipService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T05:09:55.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SftpService.cs",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\Services\\SftpService.cs",
+              "RelativeDocumentMoniker": "Services\\SftpService.cs",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\Services\\SftpService.cs",
+              "RelativeToolTip": "Services\\SftpService.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAMwEAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T04:28:23.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ZipService.cs",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\Services\\ZipService.cs",
+              "RelativeDocumentMoniker": "Services\\ZipService.cs",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\Services\\ZipService.cs",
+              "RelativeToolTip": "Services\\ZipService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T04:27:21.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T04:25:55.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileUploadController.cs",
+              "DocumentMoniker": "C:\\SelfStudies\\ZipUploadToSFTP\\Controllers\\FileUploadController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FileUploadController.cs",
+              "ToolTip": "C:\\SelfStudies\\ZipUploadToSFTP\\Controllers\\FileUploadController.cs",
+              "RelativeToolTip": "Controllers\\FileUploadController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAlwDAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T04:25:52.315Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

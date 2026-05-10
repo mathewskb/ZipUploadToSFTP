@@ -1,0 +1,186 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ZipUploadToSFTP/1.0.0": {
+        "dependencies": {
+          "AWSSDK.SimpleSystemsManagement": "4.0.7.14",
+          "Amazon.Extensions.Configuration.SystemsManager": "7.1.0",
+          "SSH.NET": "2025.1.0"
+        },
+        "runtime": {
+          "ZipUploadToSFTP.dll": {}
+        }
+      },
+      "Amazon.Extensions.Configuration.SystemsManager/7.1.0": {
+        "dependencies": {
+          "AWSSDK.AppConfigData": "4.0.2.14",
+          "AWSSDK.Extensions.NETCore.Setup": "4.0.3.21",
+          "AWSSDK.SimpleSystemsManagement": "4.0.7.14"
+        },
+        "runtime": {
+          "lib/net8.0/Amazon.Extensions.Configuration.SystemsManager.dll": {
+            "assemblyVersion": "7.1.0.0",
+            "fileVersion": "7.1.0.0"
+          }
+        }
+      },
+      "AWSSDK.AppConfigData/4.0.2.14": {
+        "dependencies": {
+          "AWSSDK.Core": "4.0.6.1"
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.AppConfigData.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.2.14"
+          }
+        }
+      },
+      "AWSSDK.Core/4.0.6.1": {
+        "runtime": {
+          "lib/net8.0/AWSSDK.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.6.1"
+          }
+        }
+      },
+      "AWSSDK.Extensions.NETCore.Setup/4.0.3.21": {
+        "dependencies": {
+          "AWSSDK.Core": "4.0.6.1",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3"
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.Extensions.NETCore.Setup.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.3.21"
+          }
+        }
+      },
+      "AWSSDK.SimpleSystemsManagement/4.0.7.14": {
+        "dependencies": {
+          "AWSSDK.Core": "4.0.6.1"
+        },
+        "runtime": {
+          "lib/net8.0/AWSSDK.SimpleSystemsManagement.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.7.14"
+          }
+        }
+      },
+      "BouncyCastle.Cryptography/2.6.2": {
+        "runtime": {
+          "lib/net6.0/BouncyCastle.Cryptography.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.6.2.46322"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/8.0.3": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1325.6609"
+          }
+        }
+      },
+      "SSH.NET/2025.1.0": {
+        "dependencies": {
+          "BouncyCastle.Cryptography": "2.6.2",
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.3"
+        },
+        "runtime": {
+          "lib/net8.0/Renci.SshNet.dll": {
+            "assemblyVersion": "2025.1.0.1",
+            "fileVersion": "2025.1.0.1"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ZipUploadToSFTP/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Amazon.Extensions.Configuration.SystemsManager/7.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2mJlP10FIYs2IRXKqKvx8zpQv16Yth8tf7iD0L68LZaOwDhs4RNf61Wmw/6pMejYSmRNAj4jhPHSdHZs2/ppSw==",
+      "path": "amazon.extensions.configuration.systemsmanager/7.1.0",
+      "hashPath": "amazon.extensions.configuration.systemsmanager.7.1.0.nupkg.sha512"
+    },
+    "AWSSDK.AppConfigData/4.0.2.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0DqTHTHBLDdGpETfc1S3bAkefSCvM4YeUXW7IQUTPrm6aSlZVjbSk3XFuogaHXw4XRO9vlejqWoqoDv55usQEg==",
+      "path": "awssdk.appconfigdata/4.0.2.14",
+      "hashPath": "awssdk.appconfigdata.4.0.2.14.nupkg.sha512"
+    },
+    "AWSSDK.Core/4.0.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rPhyuf5BtxAxI1x4a9DlMfknODiVzr9Kc5QWDjn/thmnmCLT6ggBh0zlpaXlP/MtdpN/mhEpTIODvzMIWrICVQ==",
+      "path": "awssdk.core/4.0.6.1",
+      "hashPath": "awssdk.core.4.0.6.1.nupkg.sha512"
+    },
+    "AWSSDK.Extensions.NETCore.Setup/4.0.3.21": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DwL6NanboPZVxPYR5D5s55ezlh2vhs5C6lzEzqFDoI7fOOmiTZtkfLLDzIXaWxrvw10/KFZfEVFqgT1kVO5nWA==",
+      "path": "awssdk.extensions.netcore.setup/4.0.3.21",
+      "hashPath": "awssdk.extensions.netcore.setup.4.0.3.21.nupkg.sha512"
+    },
+    "AWSSDK.SimpleSystemsManagement/4.0.7.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-li4VYAb/ZAcPjZALgFVlavj+YTIHtOVeUFivzGbCv460g7RDs/oU8l/2g/+NfBQhsSwv3JPd6P2wHWv8FKlEpw==",
+      "path": "awssdk.simplesystemsmanagement/4.0.7.14",
+      "hashPath": "awssdk.simplesystemsmanagement.4.0.7.14.nupkg.sha512"
+    },
+    "BouncyCastle.Cryptography/2.6.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7oWOcvnntmMKNzDLsdxAYqApt+AjpRpP2CShjMfIa3umZ42UQMvH0tl1qAliYPNYO6vTdcGMqnRrCPmsfzTI1w==",
+      "path": "bouncycastle.cryptography/2.6.2",
+      "hashPath": "bouncycastle.cryptography.2.6.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/8.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dL0QGToTxggRLMYY4ZYX5AMwBb+byQBd/5dMiZE07Nv73o6I5Are3C7eQTh7K2+A4ct0PVISSr7TZANbiNb2yQ==",
+      "path": "microsoft.extensions.logging.abstractions/8.0.3",
+      "hashPath": "microsoft.extensions.logging.abstractions.8.0.3.nupkg.sha512"
+    },
+    "SSH.NET/2025.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jrnbtf0ItVaXAe6jE8X/kSLa6uC+0C+7W1vepcnRQB/rD88qy4IxG7Lf1FIbWmkoc4iVXv0pKrz+Wc6J4ngmHw==",
+      "path": "ssh.net/2025.1.0",
+      "hashPath": "ssh.net.2025.1.0.nupkg.sha512"
+    }
+  }
+}
